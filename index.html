@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seko Sawah — Perkebunan &amp; Maskot Bawang Merah</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+  </style>
+</head>
+<body class="bg-[#F6F8F2] text-[#1D2B1F]">
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-[#F6F8F2]/90 backdrop-blur border-b border-[#DCE5D4]">
+    <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2.5 font-extrabold text-lg tracking-tight">
+        <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-[#7A1C3A] text-amber-100">🧅</span>
+        <span>sekosawah<span class="text-[#3D7A37]">.my.id</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-[#3B4F3E]">
+        <a href="#tentang" class="hover:text-[#7A1C3A] transition">Tentang</a>
+        <a href="#hasil" class="hover:text-[#7A1C3A] transition">Hasil Panen</a>
+        <a href="#kontak" class="hover:text-[#7A1C3A] transition">Contact</a>
+      </nav>
+      <a href="#kontak" class="rounded-full bg-[#3D7A37] px-4 py-2 text-sm font-semibold text-white hover:bg-[#2F612A] transition">
+        Hubungi Kami
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" class="max-w-6xl mx-auto px-5 py-14 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <span class="inline-flex items-center gap-2 rounded-full bg-[#E3EEDB] px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#2F612A]">
+        Welcome to Seko Sawah
+      </span>
+      <h1 class="mt-4 text-4xl md:text-5xl font-extrabold leading-tight tracking-tight">
+        Segar dari Sawah, Ramah dengan <span class="text-[#7A1C3A]">Maskot Bawang Merah</span>
+      </h1>
+      <p class="mt-4 text-[#4C5F4F] leading-relaxed">
+        Etalase digital untuk <strong>sekosawah.my.id</strong> — memadukan cerita budidaya bawang merah,
+        ilustrasi karakter lokal, dan kanal pemesanan langsung yang ringkas.
+      </p>
+      <div class="mt-7 flex flex-wrap gap-3">
+        <a href="#hasil" class="rounded-xl bg-[#7A1C3A] px-5 py-3 text-sm font-bold text-white hover:bg-[#5E142C] transition">
+          Lihat Katalog &amp; Galeri
+        </a>
+        <a href="#kontak" class="rounded-xl border border-[#C6D4BE] bg-white px-5 py-3 text-sm font-bold text-[#1D2B1F] hover:bg-[#EDF3E8] transition">
+          Pesan / Kerja Sama
+        </a>
+      </div>
+    </div>
+
+    <!-- Kartu Maskot Bawang Merah -->
+    <div class="relative rounded-3xl bg-gradient-to-br from-[#DCEAD2] via-[#F7EFE6] to-[#E8D5DC] p-8 border border-[#C9D8C0] shadow-sm">
+      <div class="flex flex-col items-center text-center">
+        <!-- SVG Ilustrasi Maskot Bawang Merah Sederhana -->
+        <svg viewBox="0 0 220 230" class="w-48 h-48 drop-shadow-sm" role="img" aria-label="Maskot bawang merah tersenyum">
+          <path d="M110 14 C102 36, 92 48, 106 60 C116 45, 122 33, 110 14 Z" fill="#3D7A37"/>
+          <path d="M110 50 C62 66, 36 112, 52 162 C64 196, 94 206, 110 206 C126 206, 156 196, 168 162 C184 112, 158 66, 110 50 Z" fill="#8C2647"/>
+          <path d="M84 70 C65 94, 62 145, 78 188" fill="none" stroke="#B6496B" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+          <circle cx="88" cy="128" r="8" fill="#1D2B1F"/>
+          <circle cx="132" cy="128" r="8" fill="#1D2B1F"/>
+          <circle cx="85" cy="125" r="2.8" fill="#fff"/>
+          <circle cx="129" cy="125" r="2.8" fill="#fff"/>
+          <path d="M94 148 Q110 164 126 148" fill="none" stroke="#1D2B1F" stroke-width="5" stroke-linecap="round"/>
+          <!-- Tangan & Sepatu -->
+          <path d="M52 144 Q28 148 24 130" fill="none" stroke="#7A1C3A" stroke-width="8" stroke-linecap="round"/>
+          <path d="M168 144 Q192 148 196 130" fill="none" stroke="#7A1C3A" stroke-width="8" stroke-linecap="round"/>
+          <rect x="78" y="202" width="22" height="18" rx="6" fill="#2A342B"/>
+          <rect x="120" y="202" width="22" height="18" rx="6" fill="#2A342B"/>
+        </svg>
+        <div class="mt-2 rounded-2xl bg-white/90 px-4 py-2 text-xs font-bold text-[#7A1C3A] border border-[#E3C8D1]">
+          Welcome to Seko Sawah!
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tentang -->
+  <section id="tentang" class="bg-white border-y border-[#E1E8DC] py-14">
+    <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-3 gap-6">
+      <div class="rounded-2xl bg-[#F6F8F2] p-6 border border-[#E0E8DA]">
+        <div class="text-2xl">🌱</div>
+        <h2 class="mt-3 font-bold text-lg">Budidaya Terarah</h2>
+        <p class="mt-1.5 text-sm text-[#4C5F4F]">Fokus pada kualitas umbi, sirkulasi tanah, dan dokumentasi musim tanam yang transparan.</p>
+      </div>
+      <div class="rounded-2xl bg-[#F6F8F2] p-6 border border-[#E0E8DA]">
+        <div class="text-2xl">🎨</div>
+        <h2 class="mt-3 font-bold text-lg">Identitas Visual Kuat</h2>
+        <p class="mt-1.5 text-sm text-[#4C5F4F]">Karakter bawang merah yang konsisten untuk kemasan, spanduk sawah, maupun konten media sosial.</p>
+      </div>
+      <div class="rounded-2xl bg-[#F6F8F2] p-6 border border-[#E0E8DA]">
+        <div class="text-2xl">📦</div>
+        <h2 class="mt-3 font-bold text-lg">Akses Cepat</h2>
+        <p class="mt-1.5 text-sm text-[#4C5F4F]">Satu halaman ringan untuk cek ketersediaan, spesifikasi, dan jalur komunikasi langsung.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hasil Panen / Paket -->
+  <section id="hasil" class="max-w-6xl mx-auto px-5 py-16">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-wider text-[#3D7A37]">Etalase</p>
+        <h2 class="text-3xl font-extrabold mt-1">Pilihan Komoditas &amp; Aset</h2>
+      </div>
+      <p class="text-sm text-[#4C5F4F] max-w-md">Sesuaikan harga, berat karung, atau tautan katalog sesuai stok terkini di Seko Sawah.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <article class="rounded-2xl bg-white border border-[#DCE5D4] p-6 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold text-[#7A1C3A] bg-[#F8E8EE] px-2.5 py-1 rounded-full">Panen Utama</span>
+          <h3 class="mt-4 text-xl font-bold">Bawang Merah Super</h3>
+          <p class="mt-2 text-sm text-[#4C5F4F]">Umbi padat, kering jemur merata, cocok untuk kebutuhan rumah tangga maupun dapur usaha.</p>
+        </div>
+        <a href="#kontak" class="mt-6 inline-flex justify-center rounded-xl bg-[#1D2B1F] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#2F4432] transition">
+          Tanyakan Stok
+        </a>
+      </article>
+
+      <article class="rounded-2xl bg-white border border-[#DCE5D4] p-6 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold text-[#2F612A] bg-[#E3EEDB] px-2.5 py-1 rounded-full">Grosir</span>
+          <h3 class="mt-4 text-xl font-bold">Paket Karung Sawah</h3>
+          <p class="mt-2 text-sm text-[#4C5F4F]">Pengiriman terjadwal untuk warung, pedagang pasar, dan suplai kuliner skala menengah.</p>
+        </div>
+        <a href="#kontak" class="mt-6 inline-flex justify-center rounded-xl bg-[#1D2B1F] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#2F4432] transition">
+          Minta Penawaran
+        </a>
+      </article>
+
+      <article class="rounded-2xl bg-white border border-[#DCE5D4] p-6 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold text-[#5C4618] bg-[#F7EED7] px-2.5 py-1 rounded-full">Brand Kit</span>
+          <h3 class="mt-4 text-xl font-bold">Wallpaper &amp; Maskot</h3>
+          <p class="mt-2 text-sm text-[#4C5F4F]">Aset ilustrasi bawang merah untuk kebutuhan promosi, stiker kemasan, dan banner kampanye.</p>
+        </div>
+        <a href="#kontak" class="mt-6 inline-flex justify-center rounded-xl bg-[#1D2B1F] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#2F4432] transition">
+          Request Aset
+        </a>
+      </article>
+    </div>
+  </section>
+
+  <!-- Contact dengan aksen daun -->
+  <section id="kontak" class="max-w-4xl mx-auto px-5 pb-20">
+    <div class="rounded-3xl bg-[#233526] text-white p-8 md:p-10 relative overflow-hidden">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+        <div class="flex items-start gap-4">
+          <!-- Ikon daun gaya anime -->
+          <svg viewBox="0 0 64 64" class="w-14 h-14 shrink-0" role="img" aria-label="Daun kontak">
+            <path d="M12 50 C14 22, 34 10, 56 10 C54 34, 40 52, 12 50 Z" fill="#68B85B"/>
+            <path d="M14 48 Q34 30 50 16" fill="none" stroke="#E4F7DE" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+          <div>
+            <p class="text-xs font-bold uppercase tracking-widest text-[#9EE093]">Contact</p>
+            <h2 class="text-2xl md:text-3xl font-extrabold mt-1">Terhubung dengan Seko Sawah</h2>
+            <p class="mt-1.5 text-sm text-[#D5E3D6]">Kirim pesan singkat untuk pemesanan, kunjungan, atau kolaborasi.</p>
+          </div>
+        </div>
+      </div>
+
+      <form id="contactForm" class="mt-7 grid sm:grid-cols-2 gap-4">
+        <input type="text" required placeholder="Nama Anda" class="rounded-xl bg-white/10 border border-white/15 px-4 py-3 text-sm placeholder:text-white/60 focus:outline-none focus:border-[#9EE093]" />
+        <input type="text" required placeholder="No. WhatsApp / Email" class="rounded-xl bg-white/10 border border-white/15 px-4 py-3 text-sm placeholder:text-white/60 focus:outline-none focus:border-[#9EE093]" />
+        <textarea required rows="3" placeholder="Tulis kebutuhan panen atau catatan Anda..." class="sm:col-span-2 rounded-xl bg-white/10 border border-white/15 px-4 py-3 text-sm placeholder:text-white/60 focus:outline-none focus:border-[#9EE093]"></textarea>
+        <div class="sm:col-span-2 flex items-center justify-between gap-4">
+          <span id="formStatus" class="text-sm text-[#9EE093]"></span>
+          <button type="submit" class="rounded-xl bg-[#7AC46D] px-6 py-3 text-sm font-bold text-[#142317] hover:bg-[#8ED681] transition">
+            Kirim Pesan
+          </button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="border-t border-[#DCE5D4] py-6 text-center text-xs text-[#5A6D5D]">
+    © 2026 sekosawah.my.id — Dibuat dengan HTML &amp; Tailwind CSS.
+  </footer>
+
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('formStatus').textContent = 'Pesan siap dicatat (hubungkan ke WhatsApp API/form backend untuk pengiriman langsung).';
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
